@@ -1,4 +1,4 @@
-# preset-smarthr
+# fasttext
 
 Web サイトのスタイルを作るに当たってテンプレートとなるものです。
 
