@@ -1,4 +1,4 @@
-# html5style
+# learning-systems
 
 Web サイトのスタイルを作るに当たってテンプレートとなるものです。
 
