@@ -1,4 +1,4 @@
-# learning-systems
+# preset-smarthr
 
 Web サイトのスタイルを作るに当たってテンプレートとなるものです。
 
